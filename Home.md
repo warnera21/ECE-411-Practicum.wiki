@@ -3,6 +3,8 @@
 ## Project Team Members - 
 Anthony Warner & Ali Ouadirou
 
+## Product Design Specifications
+To view our PDS [click here](https://github.com/warnera21/ECE-411-Practicum/blob/master/PDS%20Final%20Draft.pdf)
 
 ## Possible Ideas -
 * NFC/RFID Door Lock
